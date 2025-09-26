@@ -1,0 +1,142 @@
+# =========================
+# PYTHON (Flask, Django, FastAPI)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+wheels/
+pip-wheel-metadata/
+MANIFEST
+*.manifest
+*.spec
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static_root/
+node_modules/
+
+# Flask instance folder
+instance/
+.webassets-cache
+
+# FastAPI temporary files
+*.db
+*.sqlite
+*.sqlite3
+
+# Pytest / coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+
+# Environment
+.env
+.env.*
+.venv
+venv/
+ENV/
+env.bak/
+env/
+.envrc
+.env.local
+.env.production
+.env.development
+
+# Migrations (optional)
+*/migrations/__pycache__/
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# =========================
+# JAVASCRIPT / NODE (React)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Build output
+build/
+dist/
+.tmp/
+.cache/
+.next/
+out/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# React environment
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# EDITOR / IDE
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# SYSTEM / OS
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# =========================
+# LOGS & TEMP FILES
+# =========================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# =========================
+# DOCKER / CONTAINERS
+# =========================
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+.dockerignore
+
+# =========================
+# MISC
+# =========================
+*.sqlite3
+*.mo
+*.pot
+celerybeat-schedule
+celerybeat.pid
+instance/
+scrapy_debug.log
